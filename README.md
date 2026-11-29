@@ -12,19 +12,19 @@ I rebuilt Northstar's identity infrastructure from scratch, creating the NMG.com
 ## Tools Used
 * Windows Server
 * Active Directory Domain Services
+* Active Directory Users and Computers
 * VirtualBox
-* UTM
-* RBAC
+* Command Prompt
 * GitHub
 
 ## Project Timeline
-* Day 1: Domain creation and domain controller promotion
-* Day 2: Organizational unit and security group design
-* Day 3: User provisioning and RBAC implementation
-* Day 4: Incident response and resolution (NMG-0047)
-* Day 5: Documentation and case study packaging
+* Day 1: Built the NMG.com domain and promoted the domain controller as the foundation for all identity services
+* Day 2: Designed the OU structure and security groups to mirror Northstar's departments
+* Day 3: Provisioned users with standardized naming and mapped each to the correct group under the RBAC model
+* Day 4: Diagnosed and resolved incident NMG-0047, a high priority access for a new HR Payroll specialist. Traced the Access Denied errors and multi cause identity issue: e.g., incorrect OU placement and missing security group membership. Corrected both, verified access and documented the solution.
+* Day 5: Documented the build and packaged the case study
 
 ## Key Accomplishments
-* Built NMG.com domain from scratch
-* [Add your second key accomplishment here]
-* [Add your third key accomplishment here]
+* Built NMG.com domain from scratch, replacing an unmanaged MSP environement
+* Designed a department based OU and security group structure aligned to least privilege and HIPAA expectations
+* Diagnosed and resolved high priority incident NMG-0047, by correcting a user's misplaced OU and group membership.
