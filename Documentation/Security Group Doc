@@ -1,0 +1,9 @@
+Domain name: NMG.com
+OUs created: Finance, HR, IT, Operations
+Security groups created: Finance-Users, HR-Users, IT-Users, Operations-Users
+Purpose of each OU:
+     Finance - Manages financial activities, accounting, budgeting, payroll and financial reporting.
+     HR - Manages employee records, hiring, onboarding, benefits, and personnel related activities. 
+     IT - Manages technology systems, user accounts, network infrastructure, security, and technical support.
+     Operations - Manages day-to-day business activities, processes, resources, and operational support.
+Date Completed: 11/27/26
