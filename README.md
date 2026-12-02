@@ -7,8 +7,8 @@ Northstar Medical Group (NMG), a healthcare organization, relied on an MSP that 
 I rebuilt Northstar's identity infrastructure from scratch, creating the NMG.com domain on Windows Server and promoting a domain controller. I designed a department based Organizational Unit (OU) for 4 business units (Finance, IT, HR & Operations), then created security groups mapped to each department. I implemented a flat Role Based Access Control (RBAC) model so access is granted through group membership, never to individual users. I provisioned 15 user accounts with standardized SAMAccountName and UPN formatting and consistent attributes, placing each user in the correct OU and group at creation. I documented the process so onboarding is repeatable and audit ready.
 
 ## Video Walkthrough
-[https://www.loom.com/share/4fafc1d4fdba4910ef1935]
-afb8e4f93a
+[Watch the video walkthrough](https://www.loom.com/share/4fafc1d4fdba4910ef1935afb8e4f93a)
+
 ## Tools Used
 * Windows Server
 * Active Directory Domain Services
