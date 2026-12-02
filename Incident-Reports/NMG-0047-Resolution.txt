@@ -2,7 +2,7 @@
 2. She should be in the HR OU because she is an HR Payroll Specialist.
 3. Jane Cooper is currently a member of: Operations-Users. She should be a member of: HR-Users.
 
-The issue occured because she was placed in the incorrect OU resulting in being granted the wrong scope of access and consequently receiving an access denied error. 
+The issue occurred because she was placed in the incorrect OU resulting in being granted the wrong scope of access and consequently receiving an access denied error. 
 This is why the policies weren't applied to her properly.
 
 Ticket Number: NMG-0047
@@ -11,7 +11,7 @@ Issue reported: Unable to access HR shared resources. Desktop policies and mappe
 
 Root cause: This issue occurred because Jane Cooper was added to the wrong OU and Security Group. This resulted in her being granted the incorrect scope of access.
 
-Fix applied: Moved Jane to the correct OU - She should be in HR and not Operations. Changed security group from Operations-Users to HR Users.
+Fix applied: Moved Jane to the correct OU. She should be in HR and not Operations. Changed security group from Operations-Users to HR-Users.
 
 Verification: Reviewed the correct group HR-Users, confirmed she appears in the correct member list, opened the HR OU and confirmed Jane's account is visible inside of it.
 
